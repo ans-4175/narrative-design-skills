@@ -11,9 +11,9 @@ The basis is conceptual metaphor (Lakoff & Johnson, *Metaphors We Live By*): peo
 | Theory U + Iceberg | Descent, then ascent | Background light → dark → light again; an implied waterline where cases turn into patterns; the darkest slide is the unlearn beat |
 | Duarte Sparkline | Wave | Alternate two tonal states (*what is* vs *what could be*); end in the "could be" state |
 | SCQA / Minto Pyramid | Top-down | The answer slide is the boldest and darkest; supporting slides get progressively lighter; appendix in a neutral tone |
-| Gradual Release | Handover | The presenter's colour gradually gives way to the participants' colour (I do → we do → you do) |
+| Gradual Release (within a practice block) | Handover | The presenter's colour gradually gives way to the participants' colour (I do → we do → you do) |
 | Gagné / Merrill | Staircase | Stepped progress marker; each step is a harder problem with fewer visual aids and scaffolds |
-| Kolb / 4MAT | Four-part cycle | Four quadrant colours, with a small cycle marker showing the current position |
+| Kolb / 4MAT | Four-part cycle | Four quadrant colours, with a small cycle marker showing the current position; in a linear deck the marker repeats per cycle (see *Constraints*) |
 | Made to Stick | none (checklist) | No shape; it shapes lines, not the deck |
 
 ## Rules
@@ -25,7 +25,14 @@ The basis is conceptual metaphor (Lakoff & Johnson, *Metaphors We Live By*): peo
 6. **Map it explicitly in the plan**: every slide in the spec gets a metaphor token (depth step, wave state, stair step, quadrant).
 7. **Peaks get emphasis.** The deepest point (Theory U), the biggest gap (Sparkline), or the answer (SCQA) gets the strongest visual treatment; don't spend it elsewhere.
 
-## Worked example — Theory U, 22-slide lecture on AI ethics
+## Constraints from real decks
+- **Brand or client templates.** When the background is fixed by a template, move the shape out of the background and into system elements the template allows: an accent bar, a progress marker, accent intensity, or section dividers. Never break the client's brand to keep the metaphor.
+- **Projectors and bright rooms.** Very dark backgrounds wash out or vanish on many projectors in lit rooms. If the room is unknown, keep the darkest step at mid-dark and carry depth with accent and density instead; test one dark slide on the actual screen when possible.
+- **PDF export and printing.** Check the exported PDF, not just the browser: gradients can band, fonts can substitute, dark slides waste toner when printed as handouts. Provide a light handout version if slides will be printed.
+- **Cyclic frameworks in a linear deck.** A deck only moves forward. Show the cycle as a small recurring marker (four segments, current one filled) on each slide, and restart it visibly when a new cycle begins; don't try to make the whole deck loop.
+
+## Worked example (illustrative) — Theory U, 22-slide lecture on AI ethics
+The hex values below belong to this one deck. They show how a shape maps onto a slide sequence; they are not a palette to reuse.
 | Slides | Beat | Background |
 |---|---|---|
 | 1–6 | Title, "you've learned the theory", three cases (downloading → seeing) | Paper `#F6F4EE` and white |

@@ -26,7 +26,9 @@ Remember → Understand → Apply → Analyse → Evaluate → Create.
 
 ## Kirkpatrick's four levels (evaluation)
 1. Reaction (did they find it useful) → 2. Learning (can they do it in the room) → 3. Behaviour (do they do it at work) → 4. Results (did the metric move).
-- Decide which level you can realistically check and design one artefact for it (exit question, exercise, follow-up).
+- Decide which level you can realistically check and design one artefact for it.
+- **Level 2 is the usual minimum:** a short pre-test and the same or parallel post-test give evidence that learning happened in the room. The pre-test also verifies prior-knowledge claims (core rule 5).
+- Levels 3–4 need a follow-up after the session (a check-in, a work sample, a metric). Plan them only if someone will actually run the follow-up; otherwise say they are out of scope.
 
 ## Output of this step
 ```

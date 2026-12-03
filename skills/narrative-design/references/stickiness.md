@@ -13,7 +13,7 @@ A checklist for headlines, punchlines, openings and closings, not a flow. The en
 
 ## Applying it
 - Check the key message, every section headline, and the closing line. Not every line needs all six.
-- **Punchlines:** short, concrete, and contrastive work best ("Accurate, but not right"). One per slide at most.
+- **Punchlines:** short and concrete, one per slide at most. Contrastive lines ("Accurate, but not right") are strong but wear out fast: use at most one "not X, but Y" pattern per section, and vary the rest (a number, a question, a callback, a plain statement). Repeated contrast reads as formulaic, AI-generated copy.
 - **Numbers:** one number per slide, with a comparison ("45% vs 23%"), not a table of percentages.
 - **Closings:** call back to the opening image or phrase so the session feels finished.
 - **Misuse:** "unexpected" via gimmicks unrelated to the message; emotional content that overrides accuracy or exploits victims.

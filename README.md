@@ -42,10 +42,10 @@ It picks **one** primary framework and a couple of companions. Stacking five fra
 ## Rules it lives by
 
 - **Action Mapping first.** Your research bank is always bigger than the session. Cut before you arrange.
-- **One spine.** One primary framework; the others only support it.
-- **The framework stays backstage.** No theory names, no "Stage 3: Presencing" labels on slides. The audience should feel the movement, not read it.
+- **One spine per block.** One primary framework; the others only support it. A full-day training gets one spine per block, with a bridge between them.
+- **The framework stays backstage.** No theory names, no "Stage 3: Presencing" labels on slides. The audience should feel the movement, not read it. Activity steps people must follow are the exception: those stay on screen.
 - **"You already learned X" must be true.** It checks prior-knowledge claims against the actual syllabus.
-- **Visual metaphor, not clipart.** Theory U becomes light → dark → light. A Sparkline becomes a wave between two tones. No literal icebergs.
+- **Visual metaphor, not clipart.** Theory U becomes light → dark → light. A Sparkline becomes a wave between two tones. No literal icebergs, and it bends to your brand template and the projector, not the other way around.
 
 ## Install
 
@@ -108,4 +108,4 @@ Written from the standard literature on instructional design, presentation and s
 
 ## License
 
-MIT. Use it, fork it, and please don't open with an agenda slide. See [LICENSE](LICENSE).
+MIT. Use it, fork it, and please don't open with a generic agenda slide. See [LICENSE](LICENSE).

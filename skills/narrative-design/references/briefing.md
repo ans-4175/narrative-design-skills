@@ -12,6 +12,6 @@ Busy decision makers want the answer first and the support on request.
 ## 4MAT (Bernice McCarthy, 1980)
 Four questions in order: **Why?** (motivation, relevance) → **What?** (concepts, facts) → **How?** (practice, application) → **What if?** (adapt, extend to own context).
 - **Apply:** a completeness check for any session, especially with mixed or unknown audiences. If a section answers only "What?", the audience may not care (no Why) or cannot use it (no How / What if).
-- **Note:** 4MAT is derived from Kolb's cycle and was originally sold as serving four learning-style types. Use it as a coverage check, not as style matching (see `skill-teaching.md`).
+- **Note:** 4MAT is derived from Kolb's cycle. Use it as a coverage check, not for learning-style matching (see Kolb in `skill-teaching.md`).
 - **Misuse:** a long "Why?" that delays the content.
 - Visual shape: four quadrants travelled clockwise.

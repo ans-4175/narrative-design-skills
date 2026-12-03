@@ -18,7 +18,7 @@ The most widely used sequence in corporate training and structured classes.
 | 9 | Enhance retention and transfer | Apply to their own context; spaced follow-up |
 
 - **Apply:** for multi-skill sessions repeat 4–7 per skill rather than presenting everything then practising once.
-- **Misuse:** events 1–4 only (the usual lecture); objectives read out as a slide nobody remembers. Phrase them as what the audience will be able to do.
+- **Misuse:** events 1–4 only (the usual lecture); objectives read out as a generic agenda nobody remembers. Phrase them as what the audience will be able to do. Event 8 can be the post-test paired with a pre-test at event 3.
 
 ## Gradual Release of Responsibility (Pearson & Gallagher, 1983)
 **I do → We do → You do together → You do alone.** Responsibility moves from presenter to participants.

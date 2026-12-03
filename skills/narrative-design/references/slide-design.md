@@ -1,19 +1,16 @@
 # Slide design — turning the flow into a slide spec
 
 ## Mayer's multimedia principles (Richard Mayer, *Multimedia Learning*)
-The evidence base for slides that don't overload working memory. The ones that matter most for decks:
+The evidence base for slides that don't overload working memory. Four do most of the work in practice:
 
 | Principle | Rule for slides |
 |---|---|
 | Coherence | Cut decoration, background facts, and clipart that don't serve the point |
+| Segmenting | One idea per slide; split a dense slide into a sequence |
 | Signaling | Highlight what matters: one emphasis per slide, consistent accent colours |
 | Redundancy | Don't put the full script on the slide while saying it aloud; slides carry the claim and evidence, the voice carries the explanation |
-| Spatial contiguity | Labels sit next to what they label, not in a legend |
-| Temporal contiguity | Show the visual while it's being talked about, not a slide later |
-| Segmenting | One idea per slide; split a dense slide into a sequence |
-| Pre-training | Introduce key terms before the complex explanation that uses them |
-| Multimedia | Words plus a relevant picture or diagram beat words alone |
-| Personalization | Conversational language beats formal language |
+
+Also useful when relevant: labels next to what they label (spatial contiguity), the visual on screen while it's discussed (temporal contiguity), key terms introduced before they are used (pre-training), words plus a relevant picture (multimedia), conversational language (personalization).
 
 ## Assertion-evidence slides (Michael Alley)
 - **Headline = a full-sentence claim**, not a topic ("Errors fall on the people who can least appeal", not "Error analysis").
@@ -29,11 +26,14 @@ Body:       <evidence: number + comparison, diagram, short list>
 Punchline:  <optional, one line>
 Visual:     <diagram / chart / layout note>
 Metaphor:   <position in the framework shape: depth, colour state, step>
-Note:       <speaker cue, sensitivity flag, source>
+Note:       <short speaker cue, sensitivity flag, source and image licence; the full script lives in the narrative>
+Time:       <minutes; activity slides show a proportional time bar>
 ```
 Also produce a one-line-per-slide overview table (`# | kicker | headline | metaphor token | min`) before the detailed spec.
 
 ## Copy rules
+- **Objectives vs agenda:** a generic agenda slide ("1. Intro 2. Theory 3. Q&A") wastes the opening. Objectives phrased as what the audience will be able to do ("By 12:00 you can write acceptance criteria for your own ticket") are useful, especially in training (Gagné 2).
+- **Activity slides:** show the steps, the time box (with a proportional time bar for multi-step activities), and the output expected. These are instructions and stay visible while people work.
 - **Register:** match the audience. Formal look, conversational words is a good default for classes and internal training.
 - **Language mixing:** where the local language sounds stiff, use the familiar English technical term or phrase (*labeled high risk, but didn't reoffend*, *governance beyond the checklist*). Don't translate terms the audience uses in English at work.
 - **Pronouns:** follow the presenter's real role (see SKILL.md, core rules).
